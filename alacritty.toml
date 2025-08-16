@@ -1,0 +1,51 @@
+# Window configuration
+[window]
+decorations = "buttonless"
+dynamic_padding = true
+option_as_alt = 'OnlyLeft'
+
+[window.padding]
+x = 5
+y = 5
+
+# Font configuration
+[font]
+size = 18.0
+
+[font.normal]
+family = "Maple Mono NL"
+
+# Colors (Tokyo Night)
+[colors]
+[colors.primary]
+background = '0x1a1a27'
+foreground = '0xc0caf5'
+
+[colors.normal]
+black = '0x545c7e'
+red = '0xb2555b'
+green = '0xA6E3A1'
+yellow = '0xff9e64'
+blue = '0x6a92d7'
+magenta = '0xbb9af7'
+cyan = '0x7ccdfd'
+white = '0xc0caf5'
+
+[colors.bright]
+black = '0x545c7e'
+red = '0xb2555b'
+green = '0xA6E3A1'
+yellow = '0xe0af68'
+blue = '0x6a92d7'
+magenta = '0xbb9af7'
+cyan = '0x7ccdfd'
+white = '0xc0caf5'
+
+# Shell configuration
+[terminal]
+shell = { program = "/bin/zsh", args = [
+  "-l",
+  "-c",
+  "tmux new-session -A -s alacritty",
+] }
+
